@@ -1,0 +1,34 @@
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\bin\Debug\net8.0-windows\Atividade-UC12.exe
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\bin\Debug\net8.0-windows\Atividade-UC12.deps.json
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\bin\Debug\net8.0-windows\Atividade-UC12.runtimeconfig.json
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\bin\Debug\net8.0-windows\Atividade-UC12.dll
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\bin\Debug\net8.0-windows\Atividade-UC12.pdb
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade_UC12.Form1.resources
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade_UC12.Properties.Resources.resources
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.csproj.GenerateResource.cache
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.AssemblyInfoInputs.cache
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.AssemblyInfo.cs
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.csproj.CoreCompileInputs.cache
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.dll
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\refint\Atividade-UC12.dll
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.pdb
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.genruntimeconfig.cache
+C:\Users\murilo.dsantos2\source\repos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\ref\Atividade-UC12.dll
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\bin\Debug\net8.0-windows\Atividade-UC12.exe
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\bin\Debug\net8.0-windows\Atividade-UC12.deps.json
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\bin\Debug\net8.0-windows\Atividade-UC12.runtimeconfig.json
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\bin\Debug\net8.0-windows\Atividade-UC12.dll
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\bin\Debug\net8.0-windows\Atividade-UC12.pdb
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade_UC12.Form1.resources
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade_UC12.Properties.Resources.resources
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.csproj.GenerateResource.cache
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.AssemblyInfoInputs.cache
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.AssemblyInfo.cs
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.csproj.CoreCompileInputs.cache
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.dll
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\refint\Atividade-UC12.dll
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.pdb
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\Atividade-UC12.genruntimeconfig.cache
+C:\Users\murilo.dsantos2\OneDrive - SENAC - SP\Documentos\Atividade-UC12\Atividade-UC12\obj\Debug\net8.0-windows\ref\Atividade-UC12.dll

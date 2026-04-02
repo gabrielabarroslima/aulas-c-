@@ -1,0 +1,17 @@
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\bin\Debug\net8.0-windows\ProjetoConversor.exe
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\bin\Debug\net8.0-windows\ProjetoConversor.deps.json
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\bin\Debug\net8.0-windows\ProjetoConversor.runtimeconfig.json
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\bin\Debug\net8.0-windows\ProjetoConversor.dll
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\bin\Debug\net8.0-windows\ProjetoConversor.pdb
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ProjetoConversor.Form1.resources
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ProjetoConversor.Properties.Resources.resources
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ProjetoConversor.csproj.GenerateResource.cache
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ProjetoConversor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ProjetoConversor.AssemblyInfoInputs.cache
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ProjetoConversor.AssemblyInfo.cs
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ProjetoConversor.csproj.CoreCompileInputs.cache
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ProjetoConversor.dll
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\refint\ProjetoConversor.dll
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ProjetoConversor.pdb
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ProjetoConversor.genruntimeconfig.cache
+C:\Users\murilo.dsantos2\source\repos\ProjetoConversor\ProjetoConversor\obj\Debug\net8.0-windows\ref\ProjetoConversor.dll

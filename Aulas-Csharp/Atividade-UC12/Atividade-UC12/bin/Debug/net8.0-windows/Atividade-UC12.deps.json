@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Atividade-UC12/1.0.0": {
+        "runtime": {
+          "Atividade-UC12.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Atividade-UC12/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

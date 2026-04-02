@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\winforms-projetosesvi\u00E7os\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|solutionrelative:winforms-projetosesvi\u00E7os\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|c:\\users\\murilo.dsantos2\\source\\repos\\winforms-projetosesvi\u00E7os\\winforms-projetosesvi\u00E7os\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|solutionrelative:winforms-projetosesvi\u00E7os\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|c:\\users\\murilo.dsantos2\\source\\repos\\winforms-projetosesvi\u00E7os\\winforms-projetosesvi\u00E7os\\itemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|solutionrelative:winforms-projetosesvi\u00E7os\\itemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\winforms-projetosesvi\u00E7os\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|solutionrelative:winforms-projetosesvi\u00E7os\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|c:\\users\\murilo.dsantos2\\source\\repos\\winforms-projetosesvi\u00E7os\\winforms-projetosesvi\u00E7os\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|solutionrelative:winforms-projetosesvi\u00E7os\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|c:\\users\\murilo.dsantos2\\source\\repos\\winforms-projetosesvi\u00E7os\\winforms-projetosesvi\u00E7os\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|solutionrelative:winforms-projetosesvi\u00E7os\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\winforms-projetosesvi\u00E7os\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|solutionrelative:winforms-projetosesvi\u00E7os\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|c:\\users\\murilo.dsantos2\\source\\repos\\winforms-projetosesvi\u00E7os\\winforms-projetosesvi\u00E7os\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C747C285-1B53-40C9-9DA3-2A8D09867DA0}|WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os.csproj|solutionrelative:winforms-projetosesvi\u00E7os\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\FormLogin.cs",
+              "RelativeDocumentMoniker": "WinForms-ProjetoSesvi\u00E7os\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\FormLogin.cs",
+              "RelativeToolTip": "WinForms-ProjetoSesvi\u00E7os\\FormLogin.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T01:02:18.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormLogin.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\FormLogin.cs",
+              "RelativeDocumentMoniker": "WinForms-ProjetoSesvi\u00E7os\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\FormLogin.cs [Projeto]",
+              "RelativeToolTip": "WinForms-ProjetoSesvi\u00E7os\\FormLogin.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T00:41:15.745Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "WinForms-ProjetoSesvi\u00E7os\\FrmMenu.cs",
+              "ToolTip": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\FrmMenu.cs",
+              "RelativeToolTip": "WinForms-ProjetoSesvi\u00E7os\\FrmMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T00:39:23.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\Program.cs",
+              "RelativeDocumentMoniker": "WinForms-ProjetoSesvi\u00E7os\\Program.cs",
+              "ToolTip": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\Program.cs",
+              "RelativeToolTip": "WinForms-ProjetoSesvi\u00E7os\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T00:34:34.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmMenu.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "WinForms-ProjetoSesvi\u00E7os\\FrmMenu.cs",
+              "ToolTip": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\FrmMenu.cs [Projeto]",
+              "RelativeToolTip": "WinForms-ProjetoSesvi\u00E7os\\FrmMenu.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T00:34:03.226Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ItemServico.cs",
+              "DocumentMoniker": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\ItemServico.cs",
+              "RelativeDocumentMoniker": "WinForms-ProjetoSesvi\u00E7os\\ItemServico.cs",
+              "ToolTip": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\ItemServico.cs",
+              "RelativeToolTip": "WinForms-ProjetoSesvi\u00E7os\\ItemServico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T23:17:26.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\Form1.cs",
+              "RelativeDocumentMoniker": "WinForms-ProjetoSesvi\u00E7os\\Form1.cs",
+              "ToolTip": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\Form1.cs",
+              "RelativeToolTip": "WinForms-ProjetoSesvi\u00E7os\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T01:01:18.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\Form1.cs",
+              "RelativeDocumentMoniker": "WinForms-ProjetoSesvi\u00E7os\\Form1.cs",
+              "ToolTip": "C:\\Users\\murilo.dsantos2\\source\\repos\\WinForms-ProjetoSesvi\u00E7os\\WinForms-ProjetoSesvi\u00E7os\\Form1.cs [Projeto]",
+              "RelativeToolTip": "WinForms-ProjetoSesvi\u00E7os\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:25:22.779Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

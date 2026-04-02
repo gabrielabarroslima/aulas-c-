@@ -1,0 +1,17 @@
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\bin\Debug\net8.0-windows\PROJETONOTAS2.exe
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\bin\Debug\net8.0-windows\PROJETONOTAS2.deps.json
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\bin\Debug\net8.0-windows\PROJETONOTAS2.runtimeconfig.json
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\bin\Debug\net8.0-windows\PROJETONOTAS2.dll
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\bin\Debug\net8.0-windows\PROJETONOTAS2.pdb
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\PROJETONOTAS2.Form1.resources
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\PROJETONOTAS2.csproj.GenerateResource.cache
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\PROJETONOTAS2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\PROJETONOTAS2.AssemblyInfoInputs.cache
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\PROJETONOTAS2.AssemblyInfo.cs
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\PROJETONOTAS2.csproj.CoreCompileInputs.cache
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\PROJETONOTAS2.dll
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\refint\PROJETONOTAS2.dll
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\PROJETONOTAS2.pdb
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\PROJETONOTAS2.genruntimeconfig.cache
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\ref\PROJETONOTAS2.dll
+C:\Users\murilo.dsantos2\source\repos\PROJETONOTAS2\PROJETONOTAS2\obj\Debug\net8.0-windows\PROJETONOTAS2.Properties.Resources.resources

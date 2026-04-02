@@ -1,0 +1,17 @@
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\bin\Debug\net8.0-windows\projetoFrete.exe
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\bin\Debug\net8.0-windows\projetoFrete.deps.json
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\bin\Debug\net8.0-windows\projetoFrete.runtimeconfig.json
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\bin\Debug\net8.0-windows\projetoFrete.dll
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\bin\Debug\net8.0-windows\projetoFrete.pdb
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\projetoFrete.Form1.resources
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\projetoFrete.Properties.Resources.resources
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\projetoFrete.csproj.GenerateResource.cache
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\projetoFrete.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\projetoFrete.AssemblyInfoInputs.cache
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\projetoFrete.AssemblyInfo.cs
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\projetoFrete.csproj.CoreCompileInputs.cache
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\projetoFrete.dll
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\refint\projetoFrete.dll
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\projetoFrete.pdb
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\projetoFrete.genruntimeconfig.cache
+C:\Users\murilo.dsantos2\source\repos\projetoFrete\projetoFrete\obj\Debug\net8.0-windows\ref\projetoFrete.dll

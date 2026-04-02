@@ -1,0 +1,16 @@
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\bin\Debug\net8.0-windows\Projetocalculadora.exe
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\bin\Debug\net8.0-windows\Projetocalculadora.deps.json
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\bin\Debug\net8.0-windows\Projetocalculadora.runtimeconfig.json
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\bin\Debug\net8.0-windows\Projetocalculadora.dll
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\bin\Debug\net8.0-windows\Projetocalculadora.pdb
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\Projetocalculadora.Form1.resources
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\Projetocalculadora.csproj.GenerateResource.cache
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\Projetocalculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\Projetocalculadora.AssemblyInfoInputs.cache
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\Projetocalculadora.AssemblyInfo.cs
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\Projetocalculadora.csproj.CoreCompileInputs.cache
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\Projetocalculadora.dll
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\refint\Projetocalculadora.dll
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\Projetocalculadora.pdb
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\Projetocalculadora.genruntimeconfig.cache
+C:\Users\murilo.dsantos2\source\repos\Projetocalculadora\Projetocalculadora\obj\Debug\net8.0-windows\ref\Projetocalculadora.dll

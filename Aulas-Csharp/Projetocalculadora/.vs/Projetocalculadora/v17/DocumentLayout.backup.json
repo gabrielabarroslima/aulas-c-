@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\murilo.dsantos2\\source\\repos\\Projetocalculadora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5DF0B4A-AB39-49D3-AAFE-7C70D040CC54}|Projetocalculadora\\Projetocalculadora.csproj|c:\\users\\murilo.dsantos2\\source\\repos\\projetocalculadora\\projetocalculadora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5DF0B4A-AB39-49D3-AAFE-7C70D040CC54}|Projetocalculadora\\Projetocalculadora.csproj|solutionrelative:projetocalculadora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5DF0B4A-AB39-49D3-AAFE-7C70D040CC54}|Projetocalculadora\\Projetocalculadora.csproj|c:\\users\\murilo.dsantos2\\source\\repos\\projetocalculadora\\projetocalculadora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5DF0B4A-AB39-49D3-AAFE-7C70D040CC54}|Projetocalculadora\\Projetocalculadora.csproj|solutionrelative:projetocalculadora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\murilo.dsantos2\\source\\repos\\Projetocalculadora\\Projetocalculadora\\Form1.cs",
+              "RelativeDocumentMoniker": "Projetocalculadora\\Form1.cs",
+              "ToolTip": "C:\\Users\\murilo.dsantos2\\source\\repos\\Projetocalculadora\\Projetocalculadora\\Form1.cs",
+              "RelativeToolTip": "Projetocalculadora\\Form1.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwFIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T23:07:57.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\murilo.dsantos2\\source\\repos\\Projetocalculadora\\Projetocalculadora\\Form1.cs",
+              "RelativeDocumentMoniker": "Projetocalculadora\\Form1.cs",
+              "ToolTip": "C:\\Users\\murilo.dsantos2\\source\\repos\\Projetocalculadora\\Projetocalculadora\\Form1.cs [Projeto]",
+              "RelativeToolTip": "Projetocalculadora\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T22:56:14.247Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

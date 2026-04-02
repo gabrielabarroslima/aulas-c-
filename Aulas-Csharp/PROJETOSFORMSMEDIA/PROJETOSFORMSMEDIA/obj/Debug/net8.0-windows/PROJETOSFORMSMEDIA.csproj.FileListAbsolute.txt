@@ -1,0 +1,16 @@
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\bin\Debug\net8.0-windows\PROJETOSFORMSMEDIA.exe
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\bin\Debug\net8.0-windows\PROJETOSFORMSMEDIA.deps.json
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\bin\Debug\net8.0-windows\PROJETOSFORMSMEDIA.runtimeconfig.json
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\bin\Debug\net8.0-windows\PROJETOSFORMSMEDIA.dll
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\bin\Debug\net8.0-windows\PROJETOSFORMSMEDIA.pdb
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\PROJETOSFORMSMEDIA.Form1.resources
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\PROJETOSFORMSMEDIA.csproj.GenerateResource.cache
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\PROJETOSFORMSMEDIA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\PROJETOSFORMSMEDIA.AssemblyInfoInputs.cache
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\PROJETOSFORMSMEDIA.AssemblyInfo.cs
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\PROJETOSFORMSMEDIA.csproj.CoreCompileInputs.cache
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\PROJETOSFORMSMEDIA.dll
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\refint\PROJETOSFORMSMEDIA.dll
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\PROJETOSFORMSMEDIA.pdb
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\PROJETOSFORMSMEDIA.genruntimeconfig.cache
+C:\Users\murilo.dsantos2\source\repos\PROJETOSFORMSMEDIA\PROJETOSFORMSMEDIA\obj\Debug\net8.0-windows\ref\PROJETOSFORMSMEDIA.dll

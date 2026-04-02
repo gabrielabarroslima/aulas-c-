@@ -1,0 +1,6 @@
+C:\Users\murilo.dsantos2\source\repos\projetoServicos\projetoServicos\obj\Debug\net8.0-windows\projetoServicos.Form1.resources
+C:\Users\murilo.dsantos2\source\repos\projetoServicos\projetoServicos\obj\Debug\net8.0-windows\projetoServicos.csproj.GenerateResource.cache
+C:\Users\murilo.dsantos2\source\repos\projetoServicos\projetoServicos\obj\Debug\net8.0-windows\projetoServicos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\murilo.dsantos2\source\repos\projetoServicos\projetoServicos\obj\Debug\net8.0-windows\projetoServicos.AssemblyInfoInputs.cache
+C:\Users\murilo.dsantos2\source\repos\projetoServicos\projetoServicos\obj\Debug\net8.0-windows\projetoServicos.AssemblyInfo.cs
+C:\Users\murilo.dsantos2\source\repos\projetoServicos\projetoServicos\obj\Debug\net8.0-windows\projetoServicos.csproj.CoreCompileInputs.cache
